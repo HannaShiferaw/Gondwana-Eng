@@ -8,7 +8,7 @@ export default function Services() {
     <main>
       <PageHero
         title="Our Services"
-        text="Civil engineering services from the company profile: geotechnical investigation, highway and bridge design, survey, GIS, water well drilling and materials testing."
+        text="Land survey and GIS, road and bridge design, construction supervision, geotechnical investigation, laboratory testing, water well drilling and workshop production."
         image={images.servicesHero}
         imageAlt={images.servicesHeroAlt}
       />
@@ -18,7 +18,7 @@ export default function Services() {
           <SectionHeading
             eyebrow="Services at a glance"
             title="Choose the service your project needs"
-            text="Services as listed in the company profile. Where a service scope is not detailed in the profile, that is stated rather than invented."
+            text="Our sixteen listed services, grouped below so you can find the one your project needs."
           />
           <div className="card-grid three">
             {services.map((service) => (
@@ -40,7 +40,7 @@ export default function Services() {
           <SectionHeading
             eyebrow="Service details"
             title="What each service covers"
-            text="Each section is reusable: add, remove or rewrite a service in the central content file."
+            text="What is included in each service."
           />
           {services.map((service, index) => (
             <article className={`service-detail ${index % 2 === 1 ? 'reverse' : ''}`} id={service.id} key={service.id}>
@@ -63,7 +63,7 @@ export default function Services() {
 
       <CtaBanner
         title="Not sure which service fits?"
-        text="Describe your building, bridge, dam, road or well project and we will point you to the most relevant option."
+        text="Call or visit our head office to discuss which of the services listed above fits your project."
       />
     </main>
   )

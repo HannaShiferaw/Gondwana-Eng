@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
-import { images, products, services, site, testimonials } from '../data/siteContent.js'
+import { departments, images, products, services, site } from '../data/siteContent.js'
 import { projects } from '../data/projects.js'
 import { CtaBanner, SectionHeading } from '../components/ui.jsx'
 
@@ -31,7 +31,7 @@ export default function Home() {
               <Link to="/projects" className="button button-dark">Explore Projects</Link>
               <Link to="/contact" className="button button-outline">Contact Us</Link>
             </div>
-            <p className="hero-meta">ISO 9001:2015 Certified Company · Over 60 professionals</p>
+            <p className="hero-meta">{site.category} · {site.established}</p>
           </div>
         </div>
       </section>
@@ -42,7 +42,7 @@ export default function Home() {
             <SectionHeading
               eyebrow="About Gondwana Engineering"
               title="A multi-disciplinary civil engineering firm"
-              text="Gondwana Engineering Private Limited Company (PLC) is registered and licensed to conduct a wide spectrum of services in civil engineering, including geotechnical investigation, highway and bridge design, land survey, GIS and water well drilling."
+              text="Established in 1998 as Gondwana Consulting Engineers and renamed Gondwana Engineering in 2000, the firm is registered and licensed as a Category I Highway and Bridge Consulting Firm, with its own design studio, soil laboratory, workshop and drilling equipment in Addis Ababa."
             />
             <Link to="/about" className="text-link">Learn more about us <ArrowRight size={17} aria-hidden="true" /></Link>
           </div>
@@ -56,8 +56,8 @@ export default function Home() {
         <div className="container">
           <SectionHeading
             eyebrow="Our solutions"
-            title="Services from the company profile"
-            text="Geotechnical investigation, highway and bridge design, survey, GIS, water well drilling and materials testing, among the firm’s listed services."
+            title="Our services"
+            text="Land survey and GIS, road and bridge design, construction supervision, geotechnical investigation, pavement and materials investigation, laboratory testing, water well drilling and workshop production."
           />
           <div className="editorial-services">
             {/*
@@ -102,7 +102,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Selected work"
             title="Projects"
-            text="Selected major past work from the company profile, for buildings, bridges, dams and wind power projects."
+            text="Road and railway design and construction supervision assignments listed in the company profile, for the Ethiopian Roads Administration, the Addis Ababa City Roads Authority and the Ethiopian Railways Corporation."
           />
           <div className="project-showcase">
             {featuredProjects.map((project, index) => (
@@ -127,7 +127,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Workshop products"
             title="Laboratory accessories and bridge steel bearings"
-            text="Items produced in the company’s workshop, as listed in the company profile. Photographs shown are representative, except where the caption says an image is from the company profile."
+            text="Laboratory accessories and bridge steel bearings produced in the company’s own workshop, shown with photographs of our laboratory and workshop."
           />
           <div className="card-grid four">
             {featuredProducts.map((product) => (
@@ -150,17 +150,18 @@ export default function Home() {
       <section className="section">
         <div className="container">
           <SectionHeading
-            eyebrow="Client feedback"
-            title="What Our Clients Say"
-            text="Demonstration testimonials shown for layout review only. Replace them with verified client feedback, with permission, before the public website is launched."
+            eyebrow="Our departments and workshop"
+            title="Design, geotechnical, laboratory and workshop"
+            text="The Design and Supervision, Geotechnical and Laboratory departments and the company workshop, as shown in the company profile."
           />
-          <div className="testimonial-grid">
-            {testimonials.map((testimonial) => (
-              <article className="testimonial-card" key={testimonial.quote}>
-                <span className="testimonial-mark" aria-hidden="true">&ldquo;</span>
-                <blockquote>{testimonial.quote}</blockquote>
-                <p className="testimonial-author">{testimonial.author}</p>
-                <p className="testimonial-role">{testimonial.role}</p>
+          <div className="card-grid four">
+            {departments.map((department) => (
+              <article className="card" key={department.id}>
+                <img src={department.image} alt={department.imageAlt} />
+                <div className="card-body">
+                  <h3>{department.name}</h3>
+                  <p>{department.description}</p>
+                </div>
               </article>
             ))}
           </div>
@@ -169,7 +170,7 @@ export default function Home() {
 
       <CtaBanner
         title="Tell us about your project"
-        text="Share your investigation, design or drilling enquiry and we will respond with the next steps."
+        text="Visit our head office near Saris Telecommunication in Addis Ababa to discuss your investigation, design, supervision or drilling enquiry."
       />
     </main>
   )

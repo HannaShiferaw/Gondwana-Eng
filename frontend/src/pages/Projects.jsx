@@ -15,7 +15,7 @@ export default function Projects() {
     <main>
       <PageHero
         title="Our Projects"
-        text="Selected major past work from the company profile. Photographs shown are representative, except where the caption says an image is from the company profile."
+        text="Road and railway design and supervision assignments as listed in the company profile. Photographs show our field work from the company profile."
         image={images.projectsHero}
         imageAlt={images.projectsHeroAlt}
       />
@@ -24,8 +24,8 @@ export default function Projects() {
         <div className="container">
           <SectionHeading
             eyebrow="Project gallery"
-            title="Geotechnical investigation for buildings, bridges, dams and wind power"
-            text="Filter by category, or browse the full gallery. Each card shows the period, client and location given in the company profile, and the scope of work it covers."
+            title="Road and railway assignments"
+            text="Assignments as listed in the company profile. Each card shows the period, client, location and scope of work; contract values are not published."
           />
 
           <div className="filter-bar" role="group" aria-label="Filter projects by category">
@@ -69,7 +69,7 @@ export default function Projects() {
 
       <CtaBanner
         title="Have a project in mind?"
-        text="Tell us about your building, bridge, dam or road project and we will discuss the investigation it needs."
+        text="Call or visit our head office to discuss your road, bridge or railway project and the design or supervision it needs."
       />
     </main>
   )

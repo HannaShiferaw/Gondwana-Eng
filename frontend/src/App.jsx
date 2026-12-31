@@ -13,7 +13,7 @@ function NotFound() {
     <main className="section">
       <div className="container narrow">
         <h1>Page not found</h1>
-        <p>The page you are looking for does not exist on this demo site.</p>
+        <p>The page you are looking for does not exist on this website.</p>
         <a className="button button-primary" href="/">Return home</a>
       </div>
     </main>

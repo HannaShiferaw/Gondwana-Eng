@@ -5,7 +5,7 @@
   /* Logo accents, sampled from the supplied official logo mark: the
      dominant non-white blue is #0000F0 and the accent red is #F00000.
      They are used only for small text and structural accents (eyebrow,
-     links, icons, nav underline, service numbers, testimonial marks,
+     links, icons, nav underline, service numbers,
      hero bar, CTA border). Large surfaces stay light blue #A8D8F0,
      #EAF6FC and white, so the saturated logo colors never dominate. */
   --blue: #0000F0;
@@ -76,7 +76,6 @@ p { margin-top: 0; }
 .section-heading.center { margin-left: auto; margin-right: auto; text-align: center; }
 .section-lead, .section-heading > p:last-child { color: var(--muted); font-size: 1.08rem; }
 .section-action { margin-top: 36px; }
-.demo-note, .placeholder-note { color: var(--muted); font-size: 0.9rem; }
 
 /* Header: transparent over the hero, but the links never rely on the
    photo behind them. They sit in a dark frosted pill, white text on a
@@ -227,14 +226,6 @@ p { margin-top: 0; }
   .gallery-card:hover .project-tags, .gallery-card:focus-within .project-tags { max-height: 90px; opacity: 1; }
 }
 
-/* Testimonials: large editorial quote cards, clearly marked as demos. */
-.testimonial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.testimonial-card { background: var(--bg-tint); border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: var(--radius); padding: 32px; display: flex; flex-direction: column; }
-.testimonial-mark { color: var(--red); font-family: var(--font-heading); font-size: 3rem; font-weight: 800; line-height: 1; margin-bottom: 12px; }
-.testimonial-card blockquote { margin: 0; font-size: 1.08rem; color: var(--navy); line-height: 1.6; flex: 1; }
-.testimonial-author { font-weight: 700; color: var(--navy); margin: 22px 0 2px; }
-.testimonial-role { color: var(--muted); font-size: 0.9rem; margin: 0; }
-
 /* Logos and project meta */
 .footer-logo-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; display: inline-block; margin-bottom: 16px; }
 .footer-logo { width: 240px; height: auto; object-fit: contain; }
@@ -273,12 +264,11 @@ p { margin-top: 0; }
 .char-count, .form-note { color: var(--muted); font-size: 0.85rem; margin: 6px 0 0; }
 .form-status { padding: 14px 16px; border-radius: var(--radius-sm); font-weight: 500; }
 .form-status.success { background: #e7f5ec; border: 1px solid #a7d8b8; color: var(--success); }
-.form-status.demo { background: var(--warning-bg); border: 1px solid var(--warning-line); color: #5d4300; }
 .form-status.error { background: #fdeceb; border: 1px solid #f0a49e; color: var(--error); }
 
 /* Responsive */
 @media (max-width: 1024px) {
-  .card-grid.four, .feature-grid, .testimonial-grid { grid-template-columns: repeat(2, 1fr); }
+  .card-grid.four, .feature-grid { grid-template-columns: repeat(2, 1fr); }
   .card-grid.three, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .split, .contact-layout, .service-detail { grid-template-columns: 1fr; }
@@ -300,7 +290,7 @@ p { margin-top: 0; }
   .site-header.is-scrolled .primary-nav a:not(.button) { color: var(--ink); }
   .primary-nav a:not(.button):hover, .primary-nav a.active:not(.button) { color: var(--navy); }
   .hero { min-height: 100vh; min-height: 100svh; }
-  .card-grid.three, .card-grid.four, .card-grid.two, .feature-grid, .testimonial-grid, .gallery-grid { grid-template-columns: 1fr; }
+  .card-grid.three, .card-grid.four, .card-grid.two, .feature-grid, .gallery-grid { grid-template-columns: 1fr; }
   .cta-inner { flex-direction: column; align-items: flex-start; }
   .footer-grid { grid-template-columns: 1fr; }
   .contact-form { padding: 24px; }

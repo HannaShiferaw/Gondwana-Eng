@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Mail, MapPin, Phone, Printer } from 'lucide-react'
+import { Building2, MapPin, Phone, Printer } from 'lucide-react'
 import { site } from '../data/siteContent.js'
 import { logoFullData as logoFull } from '../assets/profileImages.js'
 
@@ -37,17 +37,17 @@ export default function Footer() {
         <div>
           <h2>Contact</h2>
           <ul className="footer-contact">
+            <li><MapPin size={17} aria-hidden="true" /><span>{site.address}</span></li>
+            <li><Building2 size={17} aria-hidden="true" /><span>{site.postalAddress}</span></li>
             <li><Phone size={17} aria-hidden="true" /><span>{site.phone}</span></li>
             <li><Printer size={17} aria-hidden="true" /><span>Fax {site.fax}</span></li>
-            <li><MapPin size={17} aria-hidden="true" /><span>{site.address}</span></li>
-            <li><Mail size={17} aria-hidden="true" /><span>{site.email}</span></li>
           </ul>
         </div>
 
         <div>
-          <h2>Certification</h2>
-          <p>{site.certification}, as stated in the company profile.</p>
-          <p>Social media links are not given in the company profile, so none are listed here.</p>
+          <h2>Company</h2>
+          <p>{site.category}.</p>
+          <p>{site.established} as Gondwana Consulting Engineers; renamed Gondwana Engineering in 2000.</p>
         </div>
       </div>
       <div className="footer-bottom">

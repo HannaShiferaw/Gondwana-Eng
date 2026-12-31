@@ -24,7 +24,7 @@ export default function Products() {
           <SectionHeading
             eyebrow="Workshop catalogue"
             title="Browse by category"
-            text="Photographs shown are representative, except where the caption says an image is from the company profile. Further specifications are to be confirmed for individual items."
+            text="Laboratory accessories and bridge steel bearings produced in our own workshop, as listed in the company profile, shown with photographs of our laboratory and workshop."
           />
 
           <div className="filter-bar" role="group" aria-label="Filter products by category">
@@ -63,7 +63,7 @@ export default function Products() {
 
       <CtaBanner
         title="Looking for a specific accessory?"
-        text="If you do not see the item you need, contact us with the item and specification and we will check what the workshop can produce."
+        text="Call or visit our head office to ask about the workshop products listed in the company profile."
       />
     </main>
   )

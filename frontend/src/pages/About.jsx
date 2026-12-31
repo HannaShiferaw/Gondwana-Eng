@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, Eye, Target } from 'lucide-react'
-import { company, images } from '../data/siteContent.js'
+import { company, departments, images } from '../data/siteContent.js'
 import { CtaBanner, PageHero, SectionHeading } from '../components/ui.jsx'
 
 export default function About() {
@@ -21,9 +21,10 @@ export default function About() {
               title="Civil engineering, geotechnical investigation and drilling"
               text={company.overview}
             />
-            <p>{company.staff}</p>
+            <p>{company.history}</p>
+            <p>{company.team}</p>
             <p>{company.facilities}</p>
-            <p><strong>Certification stated in the profile:</strong> ISO 9001:2015 Certified Company.</p>
+            <p><strong>Category I Highway and Bridge Consulting Firm</strong>, established in 1998 as Gondwana Consulting Engineers and renamed Gondwana Engineering in 2000.</p>
           </div>
           <figure className="split-media">
             <img src={images.aboutMain} alt={images.aboutMainAlt} />
@@ -53,7 +54,7 @@ export default function About() {
           <SectionHeading
             eyebrow="Goals"
             title="What the company is working towards"
-            text="Goals as stated in the company profile. The ISO/IEC 17025 laboratory accreditation listed here is a goal, not a certification already held."
+            text="Goals as stated in the company profile."
           />
           <ul className="check-list">
             {company.goals.map((goal) => (
@@ -64,6 +65,27 @@ export default function About() {
       </section>
 
       <section className="section section-tint">
+        <div className="container">
+          <SectionHeading
+            eyebrow="Our departments and workshop"
+            title="Design, geotechnical, laboratory and workshop"
+            text="The Design and Supervision, Geotechnical and Laboratory departments and the company workshop that produces laboratory accessories and bridge steel bearings, as shown in the company profile."
+          />
+          <div className="card-grid four">
+            {departments.map((department) => (
+              <article className="card" key={department.id}>
+                <img src={department.image} alt={department.imageAlt} />
+                <div className="card-body">
+                  <h3>{department.name}</h3>
+                  <p>{department.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
         <div className="container split reverse">
           <figure className="split-media">
             <img src={images.aboutSecondary} alt={images.aboutSecondaryAlt} />
@@ -83,7 +105,7 @@ export default function About() {
 
       <CtaBanner
         title="Have a question about our services?"
-        text="Contact the team with your enquiry and we will help you find the right next step."
+        text="Call or visit our head office near Saris Telecommunication in Addis Ababa to discuss our services."
       />
     </main>
   )

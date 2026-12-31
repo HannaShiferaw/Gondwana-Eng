@@ -15,7 +15,7 @@ export default function Projects() {
     <main>
       <PageHero
         title="Our Projects"
-        text="Road and railway design and supervision assignments as listed in the company profile. Photographs show our field work from the company profile."
+        text="Road and railway design and construction supervision assignments carried out by Gondwana Engineering."
         image={images.projectsHero}
         imageAlt={images.projectsHeroAlt}
       />
@@ -25,7 +25,7 @@ export default function Projects() {
           <SectionHeading
             eyebrow="Project gallery"
             title="Road and railway assignments"
-            text="Assignments as listed in the company profile. Each card shows the period, client, location and scope of work; contract values are not published."
+            text="Each project shows the period, client, location and scope of work."
           />
 
           <div className="filter-bar" role="group" aria-label="Filter projects by category">

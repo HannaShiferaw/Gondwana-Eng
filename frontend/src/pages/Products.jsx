@@ -14,7 +14,7 @@ export default function Products() {
     <main>
       <PageHero
         title="Workshop Products"
-        text="Laboratory accessories and bridge steel bearings produced in Gondwana Engineering’s workshop, as listed in the company profile."
+        text="Laboratory accessories and bridge steel bearings produced in Gondwana Engineering’s own workshop."
         image={images.productsHero}
         imageAlt={images.productsHeroAlt}
       />
@@ -24,7 +24,7 @@ export default function Products() {
           <SectionHeading
             eyebrow="Workshop catalogue"
             title="Browse by category"
-            text="Laboratory accessories and bridge steel bearings produced in our own workshop, as listed in the company profile, shown with photographs of our laboratory and workshop."
+            text="Laboratory accessories and bridge steel bearings produced in our own workshop in Addis Ababa."
           />
 
           <div className="filter-bar" role="group" aria-label="Filter products by category">
@@ -63,7 +63,7 @@ export default function Products() {
 
       <CtaBanner
         title="Looking for a specific accessory?"
-        text="Call or visit our head office to ask about the workshop products listed in the company profile."
+        text="Call or visit our head office to ask about our workshop products."
       />
     </main>
   )

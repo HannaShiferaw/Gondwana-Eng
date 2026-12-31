@@ -54,7 +54,7 @@ export default function About() {
           <SectionHeading
             eyebrow="Goals"
             title="What the company is working towards"
-            text="Goals as stated in the company profile."
+            text="The goals that guide our work and our growth as a firm."
           />
           <ul className="check-list">
             {company.goals.map((goal) => (
@@ -69,7 +69,7 @@ export default function About() {
           <SectionHeading
             eyebrow="Our departments and workshop"
             title="Design, geotechnical, laboratory and workshop"
-            text="The Design and Supervision, Geotechnical and Laboratory departments and the company workshop that produces laboratory accessories and bridge steel bearings, as shown in the company profile."
+            text="Our Design and Supervision, Geotechnical and Laboratory departments, together with the company workshop that produces laboratory accessories and bridge steel bearings."
           />
           <div className="card-grid four">
             {departments.map((department) => (

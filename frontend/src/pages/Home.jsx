@@ -18,7 +18,7 @@ export default function Home() {
         stays bright, with no black gradient. The text sits in a wide
         light-blue band fading in at the bottom, in dark navy type, so
         it is readable, spacious and in the site palette. The subtitle
-        states what the company does, taken from the company profile.
+        states what the company does.
       */}
       <section className="hero">
         <img className="hero-image" src={images.hero} alt={images.heroAlt} />
@@ -102,7 +102,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Selected work"
             title="Projects"
-            text="Road and railway design and construction supervision assignments listed in the company profile, for the Ethiopian Roads Administration, the Addis Ababa City Roads Authority and the Ethiopian Railways Corporation."
+            text="Road and railway design and construction supervision assignments for the Ethiopian Roads Administration, the Addis Ababa City Roads Authority and the Ethiopian Railways Corporation."
           />
           <div className="project-showcase">
             {featuredProjects.map((project, index) => (
@@ -152,7 +152,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Our departments and workshop"
             title="Design, geotechnical, laboratory and workshop"
-            text="The Design and Supervision, Geotechnical and Laboratory departments and the company workshop, as shown in the company profile."
+            text="Our Design and Supervision, Geotechnical and Laboratory departments, together with the company workshop."
           />
           <div className="card-grid four">
             {departments.map((department) => (

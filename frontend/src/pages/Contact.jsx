@@ -53,7 +53,7 @@ export default function Contact() {
             <SectionHeading
               eyebrow="Enquiries"
               title="Departments and workshop"
-              text="The Design and Supervision, Geotechnical and Laboratory departments and the company workshop, as shown in the company profile."
+              text="Our Design and Supervision, Geotechnical and Laboratory departments, together with the company workshop."
             />
             <div className="card-grid two">
               {departments.map((department) => (
